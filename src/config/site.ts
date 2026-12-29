@@ -2,7 +2,7 @@ import { withBase } from '../utils/withBase';
 
 export const LINKEDIN_URL = 'https://www.linkedin.com/in/jordimorosbadenes/';
 export const GITHUB_PROFILE_URL = 'https://github.com/jordimorosbadenes';
-export const REPOSITORY_URL = 'https://github.com/jordimorosbadenes/setupandhold';
+export const REPOSITORY_URL = 'https://github.com/jordimorosbadenes/jordimorosbadenes.github.io';
 
 export const DEFAULT_CONTACT_EMAIL = 'jordimorosbadenes@gmail.com';
 const contactEmailFromEnv = import.meta.env.PUBLIC_CONTACT_EMAIL;

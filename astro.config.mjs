@@ -10,7 +10,9 @@ const site = siteFromEnv || defaultSite;
 // En GitHub Pages hay dos modos:
 // - Project pages: https://user.github.io/<repo>  -> base = '/<repo>'
 // - Dominio propio / user pages: https://dominio.tld -> base = '/'
-const isProjectPages = Boolean(isGithub && repo && site.includes('github.io') && site.includes(`/${repo}`));
+const isProjectPages = Boolean(
+  isGithub && repo && site.includes('github.io') && new URL(site).pathname.startsWith(`/${repo}`)
+);
 
 export default defineConfig({
   site,

@@ -1,7 +1,6 @@
 ---
 import Mini2048 from './mini2048/Mini2048.astro';
 import MiniWordle from './miniwordle/MiniWordle.astro';
-import MiniPips from './minipips/MiniPips.astro';
 
 const {
   storageKey = 'mini-2048-state-v2',
@@ -32,14 +31,6 @@ const {
         aria-controls="mg-panel-1"
         type="button"
       >Wordle</button>
-      <button
-        class="mg__tab"
-        data-mg-tab="2"
-        role="tab"
-        aria-selected="false"
-        aria-controls="mg-panel-2"
-        type="button"
-      >Pips</button>
     </div>
   </div>
 
@@ -50,10 +41,6 @@ const {
 
   <div id="mg-panel-1" class="mg__panel mg__panel--hidden" data-mg-panel="1" role="tabpanel">
     <MiniWordle />
-  </div>
-
-  <div id="mg-panel-2" class="mg__panel mg__panel--hidden" data-mg-panel="2" role="tabpanel">
-    <MiniPips />
   </div>
 </div>
 
